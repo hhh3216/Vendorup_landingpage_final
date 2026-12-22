@@ -1,0 +1,40 @@
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  align-items: center;
+  gap: 56px;
+}
+
+.title {
+  font-size: clamp(28px, 2.9vw, 40px);
+  font-weight: 800;
+  line-height: 1.32;
+  letter-spacing: -0.04em;
+  word-break: keep-all;
+}
+
+.frame {
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(30, 22, 80, 0.15);
+}
+
+.note {
+  margin-top: 16px;
+  color: #5e6269;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .frame {
+    margin: 0 -8px;
+  }
+}

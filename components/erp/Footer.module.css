@@ -1,0 +1,34 @@
+.footer {
+  padding: 0 24px;
+  background: #16181a;
+  color: #b4b6bd;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 40px 0 52px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 14px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+.inner img {
+  align-self: flex-start;
+  width: auto;
+  height: 24px;
+}
+
+.inner a {
+  color: #fff;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.nowrap {
+  white-space: nowrap;
+}

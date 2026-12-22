@@ -1,0 +1,120 @@
+.section {
+  overflow: clip; /* 노트북 받침이 화면 밖으로 가로 스크롤을 만들지 않게 */
+  background: var(--violet);
+  color: #fff;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  word-break: keep-all;
+}
+
+.title {
+  font-size: clamp(32px, 4.4vw, 62px);
+  font-weight: 800;
+  line-height: 1.26;
+  letter-spacing: -0.04em;
+}
+
+.sub {
+  color: #ece8ff;
+  font-size: clamp(17px, 1.5vw, 21px);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.devices {
+  position: relative;
+  padding-left: 20.5%;
+}
+
+.phone {
+  position: absolute;
+  bottom: -3.2%;
+  left: 0;
+  z-index: 1;
+  width: 23%;
+  height: auto;
+  filter: drop-shadow(0 24px 36px rgba(26, 13, 92, 0.5));
+}
+
+/* 노트북 테두리는 노트북 폭에 비례해야 하므로 cqw를 쓴다 */
+.laptop {
+  container-type: inline-size;
+}
+
+.screen {
+  padding: 2.5cqw 2.5cqw 2.9cqw;
+  border-radius: 3.2cqw 3.2cqw 0.6cqw 0.6cqw;
+  background: #111113;
+  box-shadow: inset 0 0 0 2px #3a3a3d;
+}
+
+.screen img {
+  border-radius: 0.7cqw;
+}
+
+.base {
+  position: relative;
+  height: 3cqw;
+  margin: 0 -3cqw;
+  border-radius: 0 0 3cqw 3cqw;
+  background: linear-gradient(180deg, #e4e4e9 0%, #c2c2c8 60%, #98989e 100%);
+}
+
+.base::after {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 18cqw;
+  height: 1.1cqw;
+  margin-left: -9cqw;
+  border-radius: 0 0 1.1cqw 1.1cqw;
+  background: #a5a5ab;
+  content: "";
+}
+
+@media (max-width: 600px) {
+  .devices {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+
+  .phone {
+    position: static;
+    z-index: 0;
+    width: 60%;
+    margin-bottom: -36%;
+  }
+
+  .laptop {
+    position: relative;
+    z-index: 1;
+    width: calc(100% + 16px);
+  }
+
+  .screen {
+    padding: 0;
+    border-radius: 14px;
+    background: none;
+    box-shadow: 0 -14px 40px rgba(26, 13, 92, 0.4);
+  }
+
+  .screen img {
+    border-radius: 14px;
+  }
+
+  .base {
+    display: none;
+  }
+}

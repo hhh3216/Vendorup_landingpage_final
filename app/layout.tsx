@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Vendor-UP — 카톡·문자로 온 주문, 오늘도 수기로 입력하셨나요?",
+  title: "밴더업 ERP | 카톡·문자 주문까지 정리하는 식자재 ERP, 월 39,000원",
   description:
-    "카톡·문자로 들어온 주문을 Vendor-UP이 읽고, 품목과 수량을 뽑아 우리 회사 품목코드에 맞춰 ERP에 올립니다. 거래처는 하던 대로 주문하시면 됩니다.",
+    "거래처는 지금처럼 카톡·문자로 주문하고, 받은 내용을 붙여넣으면 AI가 상품·단가·수량을 맞춰 ERP 주문서로 만들어요. AI 주문까지 월 39,000원(부가세 별도).",
   openGraph: {
-    title: "Vendor-UP — 주문 입력, 이제 확인만 하세요",
+    title: "카톡·문자 주문까지 정리하는 식자재 ERP, 월 39,000원",
     description:
-      "카톡·문자 주문을 AI가 읽고 품목코드에 맞춰 ERP에 등록합니다. 거래처는 하던 대로 주문하면 됩니다.",
+      "거래처는 그대로, 문자 주문은 AI가 ERP로. 밴더업 ERP.",
     type: "website",
   },
 };
