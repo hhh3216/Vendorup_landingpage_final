@@ -1,0 +1,119 @@
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 24px 96px;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px 48px;
+}
+
+.title {
+  flex: 1 1 560px;
+  font-size: clamp(29px, 4vw, 58px);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.04em;
+  word-break: keep-all;
+}
+
+.title > span {
+  display: block;
+}
+
+.title em {
+  color: var(--violet);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  margin-bottom: 8px;
+  padding: 0 32px;
+  border-radius: 12px;
+  background: var(--violet);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cta:hover {
+  background: var(--violet-deep);
+  color: #fff;
+}
+
+.figure {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
+
+/* 정지 화면 위에 영상을 겹친다. 영상이 늦게 와도 자리가 흔들리지 않는다. */
+.frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid rgba(22, 24, 26, 0.12);
+  border-radius: 20px;
+  background: #f3f2f7;
+}
+
+.frame img,
+.frame video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #5e6269;
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.toggle {
+  flex: 0 0 auto;
+  min-width: 84px; /* "재생"과 "일시정지"가 바뀔 때 옆 글이 흔들리지 않게 */
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid rgba(22, 24, 26, 0.2);
+  border-radius: 10px;
+  color: #16181a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .inner {
+    gap: 22px;
+  }
+
+  .cta {
+    width: 100%;
+  }
+
+  .frame {
+    aspect-ratio: 4 / 5;
+    margin: 0 -8px;
+    border-radius: 18px;
+  }
+}

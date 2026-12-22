@@ -1,0 +1,150 @@
+.section {
+  background: #fff;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 48px;
+}
+
+.title {
+  font-size: clamp(30px, 3.8vw, 52px);
+  font-weight: 800;
+  line-height: 1.28;
+  letter-spacing: -0.04em;
+  word-break: keep-all;
+}
+
+.sub {
+  flex: 0 1 400px;
+  color: #3f434a;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+/* --bar: 가장 긴 막대가 차지하는 폭. 옆에 금액이 들어갈 자리를 남긴다. */
+.table {
+  --bar: 82%;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  word-break: keep-all;
+}
+
+.table thead th {
+  padding: 0 0 14px;
+  border-bottom: 2px solid #16181a;
+  color: #5e6269;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.table thead th:first-child {
+  width: 24%;
+  padding-right: 16px;
+}
+
+.table tbody th,
+.table tbody td {
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(22, 24, 26, 0.12);
+}
+
+.table tbody th {
+  padding-right: 16px;
+}
+
+.name,
+.kind {
+  display: block;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.kind {
+  margin-top: 3px;
+  color: #5e6269;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.bar {
+  flex: 0 0 auto;
+  height: 44px;
+  border-radius: 6px;
+  background: #d9d5e6;
+}
+
+.price {
+  color: #3f434a;
+  font-size: clamp(17px, 1.7vw, 22px);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table .ours th,
+.table .ours td {
+  padding-top: 30px;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.ours th {
+  color: #4a26cf;
+}
+
+.ours .name {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.ours .kind {
+  color: inherit;
+  font-weight: 700;
+}
+
+.ours .bar {
+  height: 64px;
+  background: var(--violet);
+}
+
+.ours .price {
+  color: var(--violet);
+  font-size: clamp(26px, 3.6vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.note {
+  color: #5e6269;
+  font-size: 14px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+@media (max-width: 860px) {
+  .table {
+    --bar: 58%;
+  }
+}

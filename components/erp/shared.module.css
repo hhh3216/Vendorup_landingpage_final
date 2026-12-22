@@ -1,0 +1,40 @@
+/* ERP 랜딩 섹션이 같이 쓰는 바탕, 폭, 여백 */
+
+.page {
+  background: #f4f3f8;
+  color: #16181a;
+  /* layout.tsx가 불러오는 글꼴의 실제 이름은 "Pretendard Variable"이다.
+     globals.css의 "Pretendard"만으로는 이 글꼴이 적용되지 않는다. */
+  font-family:
+    "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  scroll-margin-top: 52px;
+}
+
+.pad {
+  padding-top: 128px;
+  padding-bottom: 128px;
+}
+
+@media (max-width: 860px) {
+  .pad {
+    padding-top: 76px;
+    padding-bottom: 76px;
+  }
+}
+
+/* PC와 모바일에서 원본 비율 그대로 보여주는 화면 이미지 */
+.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+}
